@@ -8,7 +8,7 @@ require (
 	github.com/frifox/siphash128 v0.0.0-20240801215021-eb27e006a340
 	github.com/stretchr/testify v1.12.1
 	github.com/testcontainers/testcontainers-go v0.45.0
-	github.com/zalando/go-keyring v0.2.8
+	github.com/zalando/go-keyring v0.2.9
 	golang.org/x/term v0.48.0
 )
 
